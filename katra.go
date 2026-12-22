@@ -82,7 +82,7 @@ type Engine struct {
 
 // New requires a trusted build of this revision's katra.wasm.
 func New(ctx context.Context, wasm []byte) (*Engine, error) {
-	rt := wazero.NewRuntimeWithConfig(ctx, wazero.NewRuntimeConfigInterpreter().WithCloseOnContextDone(true))
+	rt := wazero.NewRuntimeWithConfig(ctx, wazero.NewRuntimeConfig().WithCloseOnContextDone(true))
 	mod, err := rt.CompileModule(ctx, wasm)
 	if err != nil {
 		rt.Close(ctx)
