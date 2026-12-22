@@ -83,3 +83,11 @@ customer records and private integration details out of public contributions.
 ## Licence
 
 [MIT](LICENSE) © 2026 Abakuc.
+
+### Go execution
+
+Create one engine at service startup or on first use and reuse it. The host
+uses wazero's default engine, which compiles on supported platforms.
+Each decision still instantiates a fresh anonymous module with isolated
+memory. No session, permission result or consumed confirmation is cached.
+Close the engine when the service no longer accepts requests.
