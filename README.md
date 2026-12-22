@@ -7,6 +7,8 @@ caller within a tenant, regardless of which identity provider the tenant uses.
 **Status** — Planning. There is no installable library or supported login
 service yet.
 
+[Identity contract](specs/identity.md) · [Finite model scope](proofs/README.md)
+
 ## Scope
 
 - Verify federated sign-in and associate an identity with its issuer and subject.
