@@ -8,6 +8,8 @@ Keep business permissions and application-specific approval rules with the host.
 
 ## Commands
 
-This repository currently contains documentation only. Run `git diff --check`
-before submitting changes. Document build and test commands with the first
-implementation. Distinguish proposed behaviour from verified results.
+Install the pinned Rust toolchain, Go 1.27.4 and Node 22. Run
+`npm ci --ignore-scripts` and `make verify`. Keep decisions in the Rust
+module and use the same synthetic cases from each host. Never log identity
+material or commit build products. Keep changes to the finite packet
+separate from implementation work.
