@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "issuer": "https://issuer.example",
+    "subject": "user-1",
+    "tenant": "northwind",
+    "audience": "workspace",
+    "kind": "human"
+  },
+  "assertion": {
+    "binding": {
+      "issuer": "https://issuer.example",
+      "subject": "user-1",
+      "tenant": "northwind",
+      "audience": "workspace",
+      "kind": "human"
+    },
+    "verified": true,
+    "session": "session-1",
+    "generation": 2,
+    "issued": 1000,
+    "expires": 5000
+  },
+  "state": {
+    "binding": {
+      "issuer": "https://issuer.example",
+      "subject": "user-1",
+      "tenant": "northwind",
+      "audience": "workspace",
+      "kind": "human"
+    },
+    "active": true,
+    "generation": 2
+  },
+  "now": 2000,
+  "request": {
+    "audience": "workspace",
+    "tenant": "northwind",
+    "action": "invite",
+    "resource_type": "workspace",
+    "resource_id": "scope-1",
+    "revision": "rev-1",
+    "operation": "intent-1"
+  },
+  "max_age": 500,
+  "proof": {
+    "binding": {
+      "issuer": "https://issuer.example",
+      "subject": "user-1",
+      "tenant": "northwind",
+      "audience": "workspace",
+      "kind": "human"
+    },
+    "session": "session-1",
+    "generation": 2,
+    "request": {
+      "audience": "workspace",
+      "tenant": "northwind",
+      "action": "invite",
+      "resource_type": "workspace",
+      "resource_id": "scope-1",
+      "revision": "rev-1",
+      "operation": "intent-1"
+    },
+    "id": "proof-1",
+    "verified": true,
+    "at": 1800
+  }
+}
