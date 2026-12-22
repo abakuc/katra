@@ -5,6 +5,8 @@ pending to admitted. Three stored flags record its three input facts in
 event order. An admitted decision must satisfy each invariant. Removing
 any single input guard must cause proof rejection.
 
+- Access checks current identity, resource scope and explicit application
+  permission including any required confirmation.
 - Bind checks upstream verification, issuer/subject equality and audience,
   tenant and kind equality.
 - Recognise checks active state, binding plus generation, and time validity.

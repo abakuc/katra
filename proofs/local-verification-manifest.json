@@ -1,5 +1,43 @@
 [
   {
+    "name": "katra-access",
+    "repo": "katra",
+    "source": "specs/access.allium",
+    "initial": "specs/access.initial.json",
+    "required_yes": {
+      "Access": [
+        "recognised",
+        "resourceMatch",
+        "permitted"
+      ]
+    },
+    "required_state": {
+      "Access": {
+        "stage": "pending"
+      }
+    },
+    "stutter": [],
+    "mutations": [
+      {
+        "rule": "Access",
+        "remove": "    requires: recognised = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Access",
+        "remove": "    requires: resourceMatch = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Access",
+        "remove": "    requires: permitted = yes\n",
+        "bend_rejects": true
+      }
+    ],
+    "source_sha256": "sha256:c83ddfe84241ace01a9b812f1ce76f909bd4a0b19c2ac6c3935f491717664180",
+    "initial_sha256": "sha256:52a1d5096e9f73890661227562805262ee383f47bedbef5207463e5f6184b82a"
+  },
+  {
     "name": "katra-binding",
     "repo": "katra",
     "source": "specs/binding.allium",
