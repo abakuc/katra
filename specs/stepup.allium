@@ -1,0 +1,40 @@
+-- allium: 3
+enum Flag { no | yes }
+enum Stage { pending | admitted }
+entity Decision {
+    stage: Stage
+    first: Flag
+    second: Flag
+    third: Flag
+}
+given { item: Decision }
+rule Confirm {
+    when: Confirm(human, freshBound, consumed)
+    requires: item.stage = pending
+    requires: human = yes
+    requires: freshBound = yes
+    requires: consumed = yes
+    ensures: item.stage = admitted
+    ensures: item.first = human
+    ensures: item.second = freshBound
+    ensures: item.third = consumed
+}
+invariant RequireHuman {
+    item.stage = pending or item.first = yes
+}
+invariant RequireFreshBound {
+    item.stage = pending or item.second = yes
+}
+invariant RequireConsumed {
+    item.stage = pending or item.third = yes
+}
+surface Decisions {
+    facing view: Decision
+    exposes:
+        view.stage
+        view.first
+        view.second
+        view.third
+    provides:
+        Confirm(human: Flag, freshBound: Flag, consumed: Flag)
+}

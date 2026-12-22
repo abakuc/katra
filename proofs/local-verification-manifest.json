@@ -1,0 +1,154 @@
+[
+  {
+    "name": "katra-access",
+    "repo": "katra",
+    "source": "specs/access.allium",
+    "initial": "specs/access.initial.json",
+    "required_yes": {
+      "Access": [
+        "recognised",
+        "resourceMatch",
+        "permitted"
+      ]
+    },
+    "required_state": {
+      "Access": {
+        "stage": "pending"
+      }
+    },
+    "stutter": [],
+    "mutations": [
+      {
+        "rule": "Access",
+        "remove": "    requires: recognised = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Access",
+        "remove": "    requires: resourceMatch = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Access",
+        "remove": "    requires: permitted = yes\n",
+        "bend_rejects": true
+      }
+    ],
+    "source_sha256": "sha256:c83ddfe84241ace01a9b812f1ce76f909bd4a0b19c2ac6c3935f491717664180",
+    "initial_sha256": "sha256:52a1d5096e9f73890661227562805262ee383f47bedbef5207463e5f6184b82a"
+  },
+  {
+    "name": "katra-binding",
+    "repo": "katra",
+    "source": "specs/binding.allium",
+    "initial": "specs/binding.initial.json",
+    "required_yes": {
+      "Bind": [
+        "verified",
+        "principalMatch",
+        "scopeMatch"
+      ]
+    },
+    "required_state": {
+      "Bind": {
+        "stage": "pending"
+      }
+    },
+    "stutter": [],
+    "mutations": [
+      {
+        "rule": "Bind",
+        "remove": "    requires: verified = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Bind",
+        "remove": "    requires: principalMatch = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Bind",
+        "remove": "    requires: scopeMatch = yes\n",
+        "bend_rejects": true
+      }
+    ],
+    "source_sha256": "sha256:9509fe850a1d4257248963c90c3174b727eda8884dcb92d1cbad48fd759df800",
+    "initial_sha256": "sha256:52a1d5096e9f73890661227562805262ee383f47bedbef5207463e5f6184b82a"
+  },
+  {
+    "name": "katra-current",
+    "repo": "katra",
+    "source": "specs/current.allium",
+    "initial": "specs/current.initial.json",
+    "required_yes": {
+      "Recognise": [
+        "active",
+        "generationMatch",
+        "inWindow"
+      ]
+    },
+    "required_state": {
+      "Recognise": {
+        "stage": "pending"
+      }
+    },
+    "stutter": [],
+    "mutations": [
+      {
+        "rule": "Recognise",
+        "remove": "    requires: active = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Recognise",
+        "remove": "    requires: generationMatch = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Recognise",
+        "remove": "    requires: inWindow = yes\n",
+        "bend_rejects": true
+      }
+    ],
+    "source_sha256": "sha256:b13c968e1ea7c1973703698a03583f2337828d9dfb74c2051ad04789cedb2eb7",
+    "initial_sha256": "sha256:52a1d5096e9f73890661227562805262ee383f47bedbef5207463e5f6184b82a"
+  },
+  {
+    "name": "katra-stepup",
+    "repo": "katra",
+    "source": "specs/stepup.allium",
+    "initial": "specs/stepup.initial.json",
+    "required_yes": {
+      "Confirm": [
+        "human",
+        "freshBound",
+        "consumed"
+      ]
+    },
+    "required_state": {
+      "Confirm": {
+        "stage": "pending"
+      }
+    },
+    "stutter": [],
+    "mutations": [
+      {
+        "rule": "Confirm",
+        "remove": "    requires: human = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Confirm",
+        "remove": "    requires: freshBound = yes\n",
+        "bend_rejects": true
+      },
+      {
+        "rule": "Confirm",
+        "remove": "    requires: consumed = yes\n",
+        "bend_rejects": true
+      }
+    ],
+    "source_sha256": "sha256:b2552eb64c2ac61d7fd4f7cd8abebca3022dceaaa1171bc5c7fe824041d9eb63",
+    "initial_sha256": "sha256:52a1d5096e9f73890661227562805262ee383f47bedbef5207463e5f6184b82a"
+  }
+]
